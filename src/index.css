@@ -1,0 +1,39 @@
+body {
+  background-color: black;
+  color: white;
+  margin: 1em;
+  padding: 0;
+  min-height: 100vh;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+main {
+  display: grid;
+  grid-column: 1fr 1fr;
+}
+
+ol {
+  margin: 1em;
+}
+
+li {
+  padding: 0.2em;
+  cursor: pointer;
+  border-radius: 4px;
+}
+
+li:hover {
+  font-style: italic;
+  background-color: #333;
+}
+
+li.selected {
+  background-color: #444;
+  font-weight: bold;
+  border-left: 4px solid #fff;
+  padding-left: 0.5em;
+}

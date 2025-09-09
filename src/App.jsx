@@ -10,13 +10,21 @@ export default function App() {
     return (
       <section>
         <h2>Episodes</h2>
-        <ul>
+        <ol>
           {episodes.map((episode) => (
-            <li key={episode.id} onClick={() => setSelectedEpisode(episode)}>
+            <li
+              key={episode.id}
+              onClick={() => setSelectedEpisode(episode)}
+              className={
+                selectedEpisode && selectedEpisode.id === episode.id
+                  ? "selected"
+                  : ""
+              }
+            >
               {episode.title}
             </li>
           ))}
-        </ul>
+        </ol>
       </section>
     );
   }
@@ -42,7 +50,7 @@ export default function App() {
   }
 
   return (
-    <>
+    <div className="page">
       <header>
         <h1>Dark Echoes</h1>
       </header>
@@ -50,6 +58,6 @@ export default function App() {
         {season()}
         {episodeDetails()}
       </main>
-    </>
+    </div>
   );
 }
